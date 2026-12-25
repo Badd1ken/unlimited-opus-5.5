@@ -104,3 +104,7 @@ Refresh the chat tab. If the panel still doesn’t appear, open `chrome://extens
 The indicator tells you whether the panel applies your model and reasoning settings to outgoing messages. When it shows `OFF`, the chat uses its own settings. The extension stays enabled in Chrome.
 
 </details>
+
+## Author
+
+**Badd1ken** — [github.com/Badd1ken](https://github.com/Badd1ken)
