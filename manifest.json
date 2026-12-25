@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Otter Opus",
+  "version": "1",
+  "description": "Форс модели в otter.ai chat, Work без лимита и анти-стаб: запись файлов частями.",
+  "icons": { "128": "icon.png" },
+  "permissions": ["downloads"],
+  "background": { "service_worker": "sw.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://otter.ai/*", "https://*.otter.ai/*"],
+      "js": ["forcer_main.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["https://otter.ai/*", "https://*.otter.ai/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
